@@ -1,2 +1,2 @@
 # syncGuard
-Production-style Python API integration monitoring and recovery platform
+A Python-based API integration reliability platform with automated synchronization, failure detection, and recovery.
